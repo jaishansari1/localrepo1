@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Jaish Ansari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">JAISH</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>Jaish Ansari</h1>
+        <p class="hero-subtitle">I am a <span id="typed"></span></p>
+        <p class="hero-copy">I have learned HTML, CSS, and JavaScript. I create clean interfaces and responsive websites that feel modern and perform smoothly.</p>
+        <div class="hero-badges">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Git / GitHub</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="#projects">View Work</a>
+          <a class="button button-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-card">
+          <div class="circle"></div>
+          <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=800&q=80" alt="Professional male avatar" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section about reveal" id="about">
+      <div class="section-intro">
+        <span>About Me</span>
+        <h2>Bringing bold ideas to life with clean, polished design.</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>My name is Jaish Ansari. I have learned HTML, CSS, and JavaScript, and I understand Git and GitHub well. I build clean, responsive websites that load fast and look professional.</p>
+          <ul>
+            <li><strong>Skills:</strong> HTML, CSS, JavaScript, responsive layouts.</li>
+            <li><strong>Tools:</strong> Git, GitHub, VS Code, browser dev tools.</li>
+            <li><strong>Focus:</strong> user-friendly experiences and polished UI.</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div><span>2</span><p>Projects built</p></div>
+          <div><span>2</span><p>E-commerce websites</p></div>
+          <div><span>1</span><p>Web portfolio</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projects">
+      <div class="section-intro">
+        <span>Featured Work</span>
+        <h2>Selected projects made with attention to detail.</h2>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <div class="section-intro">
+        <span>Let’s Talk</span>
+        <h2>Ready to build your next website?</h2>
+      </div>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:jaishansari@example.com">jaishansari@example.com</a></p>
+        <p>GitHub: <a href="https://github.com/jaishansari" target="_blank" rel="noreferrer">github.com/jaishansari</a></p>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <label>
+          Your Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Your Email
+          <input type="email" name="email" placeholder="Your email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        </label>
+        <button type="submit" class="button">Send Message</button>
+        <p id="messageStatus" class="message-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Jaish Ansari. Crafted with sharp typography and thoughtful layout.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
